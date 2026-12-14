@@ -1,0 +1,11 @@
+{
+  "name": "shopsavvy-mcp",
+  "version": "2.0.0",
+  "description": "Free, open-source MCP server for any AI assistant: product lookup, current prices from tens of thousands of retailers, price history and buying guides across 30M+ products. No signup.",
+  "mcpServers": {
+    "shopsavvy": {
+      "httpUrl": "https://api.shopsavvy.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

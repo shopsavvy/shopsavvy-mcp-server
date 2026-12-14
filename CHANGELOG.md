@@ -4,6 +4,9 @@ All notable changes to `@shopsavvy/mcp-server` (the stdio bridge) and the hosted
 
 ## Unreleased
 
+### Repository
+- 2026-12-14: Plugin manifests for Claude Code, Codex, Cursor and Gemini CLI, root `mcp.json`/`.mcp.json`, an agent skill at `skills/shopsavvy-mcp/SKILL.md`, `llms-install.md` and a privacy/terms line in the README, so plugin and skill directories can list the server.
+
 ### Hosted server (https://api.shopsavvy.com/mcp)
 - 2026-11-09: In-store prices from shopper receipts appear in `product_offers`, listed separately from online offers and labeled user-collected. Warehouse-club in-store prices need a Professional plan or above with a key; anonymous use does not include them.
 - 2026-10-12: Price answers end with a source line naming ShopSavvy, linking the product page on shopsavvy.com and giving the time the latest price was checked.

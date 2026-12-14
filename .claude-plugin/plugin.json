@@ -1,0 +1,24 @@
+{
+  "name": "shopsavvy-mcp",
+  "version": "2.0.0",
+  "description": "Free, open-source MCP server for any AI assistant: product lookup, current prices from tens of thousands of retailers, price history and buying guides across 30M+ products. No signup.",
+  "author": {
+    "name": "Monolith Technologies, Inc.",
+    "email": "support@shopsavvy.com",
+    "url": "https://shopsavvy.com/agents"
+  },
+  "homepage": "https://shopsavvy.com/agents",
+  "repository": "https://github.com/shopsavvy/shopsavvy-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp server",
+    "shopping",
+    "price comparison",
+    "product search",
+    "price history",
+    "e-commerce",
+    "claude"
+  ],
+  "displayName": "ShopSavvy MCP Server"
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shopsavvy": {
+      "url": "https://api.shopsavvy.com/mcp"
+    }
+  }
+}

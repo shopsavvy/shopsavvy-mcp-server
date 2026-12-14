@@ -123,6 +123,11 @@ bun test
 - Free tools, no install: [UPC lookup](https://shopsavvy.com/tools/upc-lookup) · [QR code generator](https://shopsavvy.com/qr/create)
 - Issues: [github.com/shopsavvy/shopsavvy-mcp-server/issues](https://github.com/shopsavvy/shopsavvy-mcp-server/issues)
 - Email: hello@greatwork.company
+- Privacy policy: [shopsavvy.com/privacy](https://shopsavvy.com/privacy) · API terms: [shopsavvy.com/terms/api](https://shopsavvy.com/terms/api)
+
+## Plugin manifests
+
+The repo carries the files agent hosts and plugin directories read, all pointing at the hosted server `https://api.shopsavvy.com/mcp`: `.mcp.json` and `mcp.json` (MCP config), `.claude-plugin/` (Claude Code plugin and marketplace), `.codex-plugin/plugin.json` (Codex), `.cursor-plugin/plugin.json` (Cursor), `gemini-extension.json` with `GEMINI.md` (Gemini CLI: `gemini extensions install https://github.com/shopsavvy/shopsavvy-mcp-server`), `plugin.json` (Agent Plugins), `skills/shopsavvy-mcp/SKILL.md` (an agent skill) and `llms-install.md` (install steps for an agent).
 
 ## License
 
